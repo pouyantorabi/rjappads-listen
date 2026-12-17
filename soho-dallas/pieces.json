@@ -1321,6 +1321,22 @@
    "source": "2026-12-17-d-4e593a4df6b86d0a0f3b2b7a",
    "added": "2026-12-17T22:58:00Z",
    "updated": null
+  },
+  {
+   "n": 84,
+   "name": "Mansour Dallas Instagram Captions",
+   "key": "mansour-dallas-instagram-captions",
+   "kind": "PDF",
+   "show": "84-Mansour-Dallas-Instagram-Captions-7aa76e08.pdf",
+   "download": "84-Mansour-Dallas-Instagram-Captions-7aa76e08.pdf",
+   "download_as": "Mansour Dallas Instagram Captions.pdf",
+   "sha256": "7aa76e08b04d37a921d1fb90c18e360539773dfc0caec24f5bb1275ef062adfd",
+   "bytes": 143864,
+   "download_bytes": 143864,
+   "tab": "Social Media Designs",
+   "source": "folder:09445be14f99",
+   "added": "2026-12-17T23:08:09Z",
+   "updated": null
   }
  ],
  "adopted_from": "tools/listen_creatives.py",
@@ -1340,6 +1356,6 @@
   }
  ],
  "url": "https://listen.rjappads.com/soho-dallas/",
- "updated": "2026-12-17T23:01:43Z",
- "version": "976d412402ffcb8b"
+ "updated": "2026-12-17T23:08:09Z",
+ "version": "54d69dbd2f09bc6a"
 }
