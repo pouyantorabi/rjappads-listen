@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "cut-bar-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-55a51956-web.jpg",
+   "download": "01-Home-Feed-55a51956.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "55a519568603086c84ddf55ded808b981a789b7d079e3d6c723b3566fe277492",
+   "bytes": 232402,
+   "download_bytes": 232402,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:513c2b057ba6",
+   "added": "2026-12-22T01:26:13Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-23509c6c-web.jpg",
+   "download": "02-Full-Screen-23509c6c.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "23509c6c5e5fbe3ddcf0affbf5332c824ecb484c9ff1f887a75a4eaa3c10d936",
+   "bytes": 290699,
+   "download_bytes": 290699,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:513c2b057ba6",
+   "added": "2026-12-22T01:26:13Z",
+   "updated": null
+  }
+ ],
+ "title": "CUT BAR on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/cut-bar-ad/",
+ "updated": "2026-12-22T01:26:13Z",
+ "version": "19928f0db39f593e"
+}
