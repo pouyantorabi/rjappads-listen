@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "kp-pro-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-7c5b242c-web.jpg",
+   "download": "01-Home-Feed-7c5b242c.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "7c5b242c9f24c1d03ffafa29f70cd2d5c15df7fd00efaacff271f02b869821e9",
+   "bytes": 334071,
+   "download_bytes": 334071,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:e5411184c373",
+   "added": "2026-12-22T01:55:08Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-f6edb565-web.jpg",
+   "download": "02-Full-Screen-f6edb565.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "f6edb5657b8c3551f542c649f74f9588016a0ebf4a5ad18a490032a30fea21d6",
+   "bytes": 364661,
+   "download_bytes": 364661,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:e5411184c373",
+   "added": "2026-12-22T01:55:08Z",
+   "updated": null
+  }
+ ],
+ "title": "KP Pro Construction on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/kp-pro-ad/",
+ "updated": "2026-12-22T01:55:08Z",
+ "version": "fdb83458bc3e23bd"
+}
