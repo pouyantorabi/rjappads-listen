@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "privacy-control-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-faba4399-web.jpg",
+   "download": "01-Home-Feed-faba4399.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "faba4399782aeb145a614ebad3fbf612b184d4b8e3d2c027b6864989ad3ed0c4",
+   "bytes": 220263,
+   "download_bytes": 220263,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:968704a472b6",
+   "added": "2026-12-22T01:19:08Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-85102772-web.jpg",
+   "download": "02-Full-Screen-85102772.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "85102772153a996eb9e2beecfdcb497aa7303a5a8d0863f2a3c058fa165b5a16",
+   "bytes": 261477,
+   "download_bytes": 261477,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:968704a472b6",
+   "added": "2026-12-22T01:19:08Z",
+   "updated": null
+  }
+ ],
+ "title": "Privacy Control on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/privacy-control-ad/",
+ "updated": "2026-12-22T01:19:08Z",
+ "version": "b9d5d02478591737"
+}
