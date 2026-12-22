@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "heray-spice-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-b599fe8e-web.jpg",
+   "download": "01-Home-Feed-b599fe8e.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "b599fe8e06d93d96aeb665d72cf3470599d3b10147f6fc50b3d6070e816d53c3",
+   "bytes": 587552,
+   "download_bytes": 587552,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:30:07Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-53047c5a-web.jpg",
+   "download": "02-Full-Screen-53047c5a.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "53047c5a99b96b40ee9ec11581d8d2fe16e04d4701c6def3df5fc3fee5eab515",
+   "bytes": 654647,
+   "download_bytes": 654647,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:30:07Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Heray Spice",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/heray-spice-radio-javan-ad/",
+ "updated": "2026-12-22T05:30:07Z",
+ "version": "e8b3d81ee5a7f2d0"
+}
