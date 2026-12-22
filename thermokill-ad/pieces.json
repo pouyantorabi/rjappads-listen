@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "thermokill-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-94deddbd-web.jpg",
+   "download": "01-Home-Feed-94deddbd.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "94deddbdcea3a306273cf163ff66fa67362e7fcbf3c03877f5db36a17a0cba91",
+   "bytes": 397051,
+   "download_bytes": 397051,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:a3d2ffd59808",
+   "added": "2026-12-22T01:58:24Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-5ad3756e-web.jpg",
+   "download": "02-Full-Screen-5ad3756e.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "5ad3756e28d75a067e57ba8c294fc3f028bbc903dffc95e130dbd0456803fe14",
+   "bytes": 568671,
+   "download_bytes": 568671,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:a3d2ffd59808",
+   "added": "2026-12-22T01:58:24Z",
+   "updated": null
+  }
+ ],
+ "title": "Thermokill on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/thermokill-ad/",
+ "updated": "2026-12-22T01:58:24Z",
+ "version": "a46ea7f46edb97b0"
+}
