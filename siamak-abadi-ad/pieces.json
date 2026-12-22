@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "siamak-abadi-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-6ebaab97-web.jpg",
+   "download": "01-Home-Feed-6ebaab97.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "6ebaab977b9727bf77c9f65f49b5c7ec79c5b09e33df1194b95facaef06bc151",
+   "bytes": 244822,
+   "download_bytes": 244822,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:a6cbb3b86bc0",
+   "added": "2026-12-22T01:51:31Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-b25c9595-web.jpg",
+   "download": "02-Full-Screen-b25c9595.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "b25c9595780210aed7c2a270c87a1867988205d895f860c86660a70c29d8f860",
+   "bytes": 322398,
+   "download_bytes": 322398,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:a6cbb3b86bc0",
+   "added": "2026-12-22T01:51:31Z",
+   "updated": null
+  }
+ ],
+ "title": "Siamak Abadi Real Estate on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/siamak-abadi-ad/",
+ "updated": "2026-12-22T01:51:31Z",
+ "version": "6cd0256de6eb8fce"
+}
