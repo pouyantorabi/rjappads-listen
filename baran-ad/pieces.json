@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "baran-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-e9fa6131-web.jpg",
+   "download": "01-Home-Feed-e9fa6131.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "e9fa6131f3e58dbad8905d9653073dc4fb5e95ae9960589ac798189348f9d2db",
+   "bytes": 330049,
+   "download_bytes": 330049,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:4ed0fb257a31",
+   "added": "2026-12-22T02:01:51Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-bf3da970-web.jpg",
+   "download": "02-Full-Screen-bf3da970.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "bf3da9702bc5d04c042da64e5964ae85e8969300ccf616daf41d9f7487e4afe8",
+   "bytes": 357403,
+   "download_bytes": 357403,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:4ed0fb257a31",
+   "added": "2026-12-22T02:01:51Z",
+   "updated": null
+  }
+ ],
+ "title": "Baran on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/baran-ad/",
+ "updated": "2026-12-22T02:01:51Z",
+ "version": "e1e11ec1f5efea65"
+}
