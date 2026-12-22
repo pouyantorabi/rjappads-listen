@@ -7,23 +7,30 @@
    "name": "Rose small",
    "key": "rose-small",
    "kind": "picture",
-   "show": "01-Rose-small-6e8cb793-web.jpg",
-   "download": "01-Rose-small-6e8cb793.jpg",
+   "show": "01-Rose-small-8a63c7b8-web.jpg",
+   "download": "01-Rose-small-8a63c7b8.jpg",
    "download_as": "Rose small.jpg",
-   "sha256": "6e8cb79323eaf6acd9fa48af718609728557b9d888f367f33fede882f985aff2",
-   "bytes": 7536,
-   "download_bytes": 7536,
-   "width": 160,
-   "height": 160,
+   "sha256": "8a63c7b89f29ff17ed579e0abf5be43e34b7a95f68310a9d8d006a816a3eb1a6",
+   "bytes": 9230,
+   "download_bytes": 9230,
+   "width": 192,
+   "height": 192,
    "source": "folder:9d6dadbee5ee",
    "added": "2026-12-22T01:29:18Z",
-   "updated": null
+   "updated": "2026-12-22T01:31:46Z",
+   "before": [
+    {
+     "sha256": "6e8cb79323eaf6acd9fa48af718609728557b9d888f367f33fede882f985aff2",
+     "until": "2026-12-22T01:31:46Z",
+     "name": "Rose small"
+    }
+   ]
   }
  ],
  "title": "Rose, RJ Advertising",
  "by": "RJ Advertising",
  "note": "Rose is our AI sales assistant.",
  "url": "https://listen.rjappads.com/rose/",
- "updated": "2026-12-22T01:29:18Z",
- "version": "15cddeed90497645"
+ "updated": "2026-12-22T01:31:46Z",
+ "version": "2edcbd47e13fa2aa"
 }
