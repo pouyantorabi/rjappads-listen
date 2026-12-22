@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "taglyan-complex-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-59e1e9fe-web.jpg",
+   "download": "01-Home-Feed-59e1e9fe.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "59e1e9fe9cc35af0669569b4ced0b41d093e7492c22bd6a0043491c1f882059f",
+   "bytes": 482127,
+   "download_bytes": 482127,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:26:01Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-087d583f-web.jpg",
+   "download": "02-Full-Screen-087d583f.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "087d583fbd83ed0fd5c029a25524a31c8ac6404446f01b91e1566355af730ee2",
+   "bytes": 570854,
+   "download_bytes": 570854,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:26:01Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Taglyan Complex",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/taglyan-complex-radio-javan-ad/",
+ "updated": "2026-12-22T05:26:01Z",
+ "version": "269397c3ee0947cd"
+}
