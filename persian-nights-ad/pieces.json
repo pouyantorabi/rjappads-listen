@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "persian-nights-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-55fd864f-web.jpg",
+   "download": "01-Home-Feed-55fd864f.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "55fd864f6367deb196c8164afb8abbcf82a193d2cedc59499f4d3f97d2e84fa5",
+   "bytes": 311750,
+   "download_bytes": 311750,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:9dd85479e341",
+   "added": "2026-12-22T01:25:01Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-4d621e3c-web.jpg",
+   "download": "02-Full-Screen-4d621e3c.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "4d621e3c1f80e6510754619656b02a727c200bc13250576b3a0839a344491471",
+   "bytes": 309888,
+   "download_bytes": 309888,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:9dd85479e341",
+   "added": "2026-12-22T01:25:01Z",
+   "updated": null
+  }
+ ],
+ "title": "Persian Nights on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/persian-nights-ad/",
+ "updated": "2026-12-22T01:25:01Z",
+ "version": "094051647f0a967d"
+}
