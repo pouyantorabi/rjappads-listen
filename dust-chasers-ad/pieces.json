@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "dust-chasers-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-eec12058-web.jpg",
+   "download": "01-Home-Feed-eec12058.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "eec120584abdc24e43b9a16385da48eabc745383ba3a1eb971e4aebef5b6d2c3",
+   "bytes": 244847,
+   "download_bytes": 244847,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:97ec7e9e51eb",
+   "added": "2026-12-22T01:23:49Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-cb5a1200-web.jpg",
+   "download": "02-Full-Screen-cb5a1200.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "cb5a12004a7c524555316f890badb505f98d017ec54736feafb5c8eb1d49930f",
+   "bytes": 221219,
+   "download_bytes": 221219,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:97ec7e9e51eb",
+   "added": "2026-12-22T01:23:49Z",
+   "updated": null
+  }
+ ],
+ "title": "Dust Chasers on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/dust-chasers-ad/",
+ "updated": "2026-12-22T01:23:49Z",
+ "version": "fae8b60474475908"
+}
