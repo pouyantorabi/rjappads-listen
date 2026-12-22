@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "autorama-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-00a198f8-web.jpg",
+   "download": "01-Home-Feed-00a198f8.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "00a198f81eddfd847bbf00e97da3e922173c74de5f175655a7323c37590c0a6d",
+   "bytes": 206060,
+   "download_bytes": 206060,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:31:44Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-8ef8d206-web.jpg",
+   "download": "02-Full-Screen-8ef8d206.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "8ef8d20679bb28fc11f18e5e5c613ce2c40c76a1aa84f50a767b75b94f60c7ae",
+   "bytes": 235242,
+   "download_bytes": 235242,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:31:44Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Autorama",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/autorama-radio-javan-ad/",
+ "updated": "2026-12-22T05:31:44Z",
+ "version": "b03f5c31710f730d"
+}
