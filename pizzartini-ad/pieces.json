@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "pizzartini-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-f0bc7007-web.jpg",
+   "download": "01-Home-Feed-f0bc7007.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "f0bc7007f00c33bf7e8747c309f56207d31652f17a6eeba8266c50e9e9001ec5",
+   "bytes": 287065,
+   "download_bytes": 287065,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:e3856b00a811",
+   "added": "2026-12-22T01:59:16Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-9eb779b6-web.jpg",
+   "download": "02-Full-Screen-9eb779b6.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "9eb779b6baec27b9bd21e6cba535a34b8101ab857dab005ffc6dd02c1148f7a2",
+   "bytes": 300054,
+   "download_bytes": 300054,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:e3856b00a811",
+   "added": "2026-12-22T01:59:16Z",
+   "updated": null
+  }
+ ],
+ "title": "PizzArtini on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/pizzartini-ad/",
+ "updated": "2026-12-22T01:59:16Z",
+ "version": "b12f1b68c2d81451"
+}
