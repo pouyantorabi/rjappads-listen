@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "studio-photo-rose-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-d8587f2f-web.jpg",
+   "download": "01-Home-Feed-d8587f2f.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "d8587f2f1abe462296e65cf2fa73a9e7cb94df39c51e29e550ee71b3d811f9f0",
+   "bytes": 188087,
+   "download_bytes": 188087,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:5ef24f03248c",
+   "added": "2026-12-22T02:03:04Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-7df4d5d4-web.jpg",
+   "download": "02-Full-Screen-7df4d5d4.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "7df4d5d44d79b9f1aaca8fdb4c9b1c8c675ce5dbdf2988230eb8d4723fbf8229",
+   "bytes": 192543,
+   "download_bytes": 192543,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:5ef24f03248c",
+   "added": "2026-12-22T02:03:04Z",
+   "updated": null
+  }
+ ],
+ "title": "Studio Photo Rose on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/studio-photo-rose-ad/",
+ "updated": "2026-12-22T02:03:04Z",
+ "version": "63d64e3a6ce95813"
+}
