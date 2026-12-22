@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "kavian-karimi-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-c845a6e1-web.jpg",
+   "download": "01-Home-Feed-c845a6e1.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "c845a6e11d934eab567d75c3c33eeb57387d78ffd29a0c802e5ca202356f3ba2",
+   "bytes": 193202,
+   "download_bytes": 193202,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:fd77dc67c15c",
+   "added": "2026-12-22T01:52:44Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-ce0c9958-web.jpg",
+   "download": "02-Full-Screen-ce0c9958.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "ce0c9958060104727c854c041d92caf560f2e7408f2ff3649809a5f1f19b7c33",
+   "bytes": 198880,
+   "download_bytes": 198880,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:fd77dc67c15c",
+   "added": "2026-12-22T01:52:44Z",
+   "updated": null
+  }
+ ],
+ "title": "Kavian Karimi on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/kavian-karimi-ad/",
+ "updated": "2026-12-22T01:52:44Z",
+ "version": "18849bbcd20e3cb2"
+}
