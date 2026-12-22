@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "afraa-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-56d3acc4-web.jpg",
+   "download": "01-Home-Feed-56d3acc4.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "56d3acc4be8283c1d724e8c8480a3084ea3601c19491dbf710df40d9dd87e7c7",
+   "bytes": 335898,
+   "download_bytes": 335898,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:a28166dff6ca",
+   "added": "2026-12-22T01:56:00Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-482b1b70-web.jpg",
+   "download": "02-Full-Screen-482b1b70.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "482b1b702d647e6a2a464316747d83429948ee7f716dcb3d148f25ee8dbcb759",
+   "bytes": 312863,
+   "download_bytes": 312863,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:a28166dff6ca",
+   "added": "2026-12-22T01:56:00Z",
+   "updated": null
+  }
+ ],
+ "title": "Afraa on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/afraa-ad/",
+ "updated": "2026-12-22T01:56:00Z",
+ "version": "73a5d00b36e1f3de"
+}
