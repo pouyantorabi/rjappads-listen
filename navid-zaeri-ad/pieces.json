@@ -7,40 +7,92 @@
    "name": "Home Feed",
    "key": "home-feed",
    "kind": "picture",
-   "show": "01-Home-Feed-28b9c477-web.jpg",
-   "download": "01-Home-Feed-28b9c477.jpg",
+   "show": "01-Home-Feed-a1278225-web.jpg",
+   "download": "01-Home-Feed-a1278225.jpg",
    "download_as": "Home Feed.jpg",
-   "sha256": "28b9c4776de11d0d73d58f08addc50a0c672ad509db41be50b5de713f4b16750",
-   "bytes": 247449,
-   "download_bytes": 247449,
+   "sha256": "a127822550deb9cea6014c7d5fae484cf05399e58504fa594280d6fafcb9b6ed",
+   "bytes": 253452,
+   "download_bytes": 253452,
    "width": 1200,
    "height": 1200,
-   "source": "folder:80037834ad2c",
+   "group": "In English",
+   "source": "2026-12-22-first-ad-pictures-en",
    "added": "2026-12-22T01:20:53Z",
-   "updated": null
+   "updated": "2026-12-22T03:24:58Z",
+   "before": [
+    {
+     "sha256": "28b9c4776de11d0d73d58f08addc50a0c672ad509db41be50b5de713f4b16750",
+     "until": "2026-12-22T03:24:58Z",
+     "name": "Home Feed"
+    }
+   ]
   },
   {
    "n": 2,
    "name": "Full Screen",
    "key": "full-screen",
    "kind": "picture",
-   "show": "02-Full-Screen-bfd5dd5c-web.jpg",
-   "download": "02-Full-Screen-bfd5dd5c.jpg",
+   "show": "02-Full-Screen-6b67702f-web.jpg",
+   "download": "02-Full-Screen-6b67702f.jpg",
    "download_as": "Full Screen.jpg",
+   "sha256": "6b67702f5383ee4f9e6282a85941cc1385279a26e71d80519a20b53bac5f0e3d",
+   "bytes": 226515,
+   "download_bytes": 226515,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-first-ad-pictures-en",
+   "added": "2026-12-22T01:20:53Z",
+   "updated": "2026-12-22T03:24:58Z",
+   "before": [
+    {
+     "sha256": "bfd5dd5ceee9213a9335b5c21b43e2d3ce93292411e66468edf9f9cedec4014a",
+     "until": "2026-12-22T03:24:58Z",
+     "name": "Full Screen"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Home Feed in Farsi",
+   "key": "home-feed-in-farsi",
+   "kind": "picture",
+   "show": "03-Home-Feed-in-Farsi-28b9c477-web.jpg",
+   "download": "03-Home-Feed-in-Farsi-28b9c477.jpg",
+   "download_as": "Home Feed in Farsi.jpg",
+   "sha256": "28b9c4776de11d0d73d58f08addc50a0c672ad509db41be50b5de713f4b16750",
+   "bytes": 247449,
+   "download_bytes": 247449,
+   "width": 1200,
+   "height": 1200,
+   "group": "In Farsi",
+   "source": "folder:5c65b2df7eda",
+   "added": "2026-12-22T03:24:58Z",
+   "updated": null
+  },
+  {
+   "n": 4,
+   "name": "Full Screen in Farsi",
+   "key": "full-screen-in-farsi",
+   "kind": "picture",
+   "show": "04-Full-Screen-in-Farsi-bfd5dd5c-web.jpg",
+   "download": "04-Full-Screen-in-Farsi-bfd5dd5c.jpg",
+   "download_as": "Full Screen in Farsi.jpg",
    "sha256": "bfd5dd5ceee9213a9335b5c21b43e2d3ce93292411e66468edf9f9cedec4014a",
    "bytes": 215999,
    "download_bytes": 215999,
    "width": 1080,
    "height": 1920,
-   "source": "folder:80037834ad2c",
-   "added": "2026-12-22T01:20:53Z",
+   "group": "In Farsi",
+   "source": "folder:5c65b2df7eda",
+   "added": "2026-12-22T03:24:58Z",
    "updated": null
   }
  ],
  "title": "Navid Zaeri on Radio Javan",
  "by": "RJ Advertising",
- "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "note": "Your ad in English first, and the same ad in Farsi below. One picture for the Home Feed, one for Full Screen.",
  "url": "https://listen.rjappads.com/navid-zaeri-ad/",
- "updated": "2026-12-22T01:20:53Z",
- "version": "9ea637146bdcc3da"
+ "updated": "2026-12-22T03:24:58Z",
+ "version": "ab9fb5ea367e1d48"
 }
