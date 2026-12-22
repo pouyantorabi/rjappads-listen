@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "kalamala-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-cff221a8-web.jpg",
+   "download": "01-Home-Feed-cff221a8.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "cff221a8880663e64ae3e3b5d708bf45623b4673bc5dfdef0e46e673a781451d",
+   "bytes": 257754,
+   "download_bytes": 257754,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:23:07Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-506d4de7-web.jpg",
+   "download": "02-Full-Screen-506d4de7.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "506d4de7ce20b082533e12c1d1dbd16cec6ba70e0b87b7f3fccb6cd6e2c3d24c",
+   "bytes": 296638,
+   "download_bytes": 296638,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:23:07Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Kalamala",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/kalamala-radio-javan-ad/",
+ "updated": "2026-12-22T05:23:07Z",
+ "version": "6777e2a3c6075150"
+}
