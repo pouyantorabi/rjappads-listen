@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "exir-plumbing-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-4dd03062-web.jpg",
+   "download": "01-Home-Feed-4dd03062.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "4dd0306291a487624667d4e275b380848012fc683b2a38b7d318bd4b5aed1bf0",
+   "bytes": 232629,
+   "download_bytes": 232629,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:aa2c2a7af10b",
+   "added": "2026-12-22T01:17:04Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-c11b6e45-web.jpg",
+   "download": "02-Full-Screen-c11b6e45.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "c11b6e45fe9cf328bde921b07d344a2fc89e4c07c04205ff842b8ab4a9e9270c",
+   "bytes": 236041,
+   "download_bytes": 236041,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:aa2c2a7af10b",
+   "added": "2026-12-22T01:17:04Z",
+   "updated": null
+  }
+ ],
+ "title": "Exir Plumbing on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/exir-plumbing-ad/",
+ "updated": "2026-12-22T01:17:04Z",
+ "version": "3f287042968a06e7"
+}
