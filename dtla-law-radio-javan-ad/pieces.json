@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "dtla-law-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-d99fd291-web.jpg",
+   "download": "01-Home-Feed-d99fd291.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "d99fd29100030df0d8912ca7bc15b540abd09289d8dc5748597474ab447b3855",
+   "bytes": 240136,
+   "download_bytes": 240136,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:27:13Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-6d87baf1-web.jpg",
+   "download": "02-Full-Screen-6d87baf1.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "6d87baf1a14cc092fe221bc0f5827338ea12ce3aff0cf9216fd63275a5a5dde8",
+   "bytes": 207469,
+   "download_bytes": 207469,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:27:13Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for DTLA Law Group",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/dtla-law-radio-javan-ad/",
+ "updated": "2026-12-22T05:27:13Z",
+ "version": "2e95a8236ead9f89"
+}
