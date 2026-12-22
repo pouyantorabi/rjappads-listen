@@ -7,40 +7,92 @@
    "name": "Home Feed",
    "key": "home-feed",
    "kind": "picture",
-   "show": "01-Home-Feed-ff0bf74c-web.jpg",
-   "download": "01-Home-Feed-ff0bf74c.jpg",
+   "show": "01-Home-Feed-6f2333e7-web.jpg",
+   "download": "01-Home-Feed-6f2333e7.jpg",
    "download_as": "Home Feed.jpg",
-   "sha256": "ff0bf74c225d4662b9942318e7ef467d4f9b42ef3ba6afc020563a4a2c757ff8",
-   "bytes": 198696,
-   "download_bytes": 198696,
+   "sha256": "6f2333e7d60f1fd1710b805c7ceb678d9a58a1e6584c4f51496c94d3a2e153cc",
+   "bytes": 194633,
+   "download_bytes": 194633,
    "width": 1200,
    "height": 1200,
-   "source": "folder:9326a280df1d",
+   "group": "In English",
+   "source": "2026-12-22-first-ad-pictures-en",
    "added": "2026-12-22T01:27:25Z",
-   "updated": null
+   "updated": "2026-12-22T03:33:15Z",
+   "before": [
+    {
+     "sha256": "ff0bf74c225d4662b9942318e7ef467d4f9b42ef3ba6afc020563a4a2c757ff8",
+     "until": "2026-12-22T03:33:15Z",
+     "name": "Home Feed"
+    }
+   ]
   },
   {
    "n": 2,
    "name": "Full Screen",
    "key": "full-screen",
    "kind": "picture",
-   "show": "02-Full-Screen-a66bc55e-web.jpg",
-   "download": "02-Full-Screen-a66bc55e.jpg",
+   "show": "02-Full-Screen-0af40346-web.jpg",
+   "download": "02-Full-Screen-0af40346.jpg",
    "download_as": "Full Screen.jpg",
+   "sha256": "0af4034642d45724d8c6cae9e759eb2b52dec2c87ae1ccedbe9db5520c231273",
+   "bytes": 173530,
+   "download_bytes": 173530,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-first-ad-pictures-en",
+   "added": "2026-12-22T01:27:25Z",
+   "updated": "2026-12-22T03:33:15Z",
+   "before": [
+    {
+     "sha256": "a66bc55e230eaaa53d0279091800faec3d0a4de90ef8e1c6810ae5ede61dbb25",
+     "until": "2026-12-22T03:33:15Z",
+     "name": "Full Screen"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Home Feed in Farsi",
+   "key": "home-feed-in-farsi",
+   "kind": "picture",
+   "show": "03-Home-Feed-in-Farsi-ff0bf74c-web.jpg",
+   "download": "03-Home-Feed-in-Farsi-ff0bf74c.jpg",
+   "download_as": "Home Feed in Farsi.jpg",
+   "sha256": "ff0bf74c225d4662b9942318e7ef467d4f9b42ef3ba6afc020563a4a2c757ff8",
+   "bytes": 198696,
+   "download_bytes": 198696,
+   "width": 1200,
+   "height": 1200,
+   "group": "In Farsi",
+   "source": "folder:1e2fa868aefb",
+   "added": "2026-12-22T03:33:15Z",
+   "updated": null
+  },
+  {
+   "n": 4,
+   "name": "Full Screen in Farsi",
+   "key": "full-screen-in-farsi",
+   "kind": "picture",
+   "show": "04-Full-Screen-in-Farsi-a66bc55e-web.jpg",
+   "download": "04-Full-Screen-in-Farsi-a66bc55e.jpg",
+   "download_as": "Full Screen in Farsi.jpg",
    "sha256": "a66bc55e230eaaa53d0279091800faec3d0a4de90ef8e1c6810ae5ede61dbb25",
    "bytes": 180875,
    "download_bytes": 180875,
    "width": 1080,
    "height": 1920,
-   "source": "folder:9326a280df1d",
-   "added": "2026-12-22T01:27:25Z",
+   "group": "In Farsi",
+   "source": "folder:1e2fa868aefb",
+   "added": "2026-12-22T03:33:15Z",
    "updated": null
   }
  ],
  "title": "The Neema Tavakoli Law Group on Radio Javan",
  "by": "RJ Advertising",
- "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "note": "Your ad in English first, and the same ad in Farsi below. One picture for the Home Feed, one for Full Screen.",
  "url": "https://listen.rjappads.com/tavakoli-law-ad/",
- "updated": "2026-12-22T01:27:25Z",
- "version": "90f7f569539751fe"
+ "updated": "2026-12-22T03:33:15Z",
+ "version": "e673f72a0f19ee82"
 }
