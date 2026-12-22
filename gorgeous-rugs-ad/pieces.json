@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "gorgeous-rugs-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-df662f91-web.jpg",
+   "download": "01-Home-Feed-df662f91.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "df662f910984e855d9e91411853f08d408c36a4732286561e47b61b784a8194d",
+   "bytes": 352463,
+   "download_bytes": 352463,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:47b10617e1b9",
+   "added": "2026-12-22T01:53:55Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-407b2713-web.jpg",
+   "download": "02-Full-Screen-407b2713.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "407b27139cff54733436bb5e4b26023c12b454d468b90eea60753a45d38941be",
+   "bytes": 439428,
+   "download_bytes": 439428,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:47b10617e1b9",
+   "added": "2026-12-22T01:53:55Z",
+   "updated": null
+  }
+ ],
+ "title": "Gorgeous Rugs on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/gorgeous-rugs-ad/",
+ "updated": "2026-12-22T01:53:55Z",
+ "version": "f38b032754053ee9"
+}
