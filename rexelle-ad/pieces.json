@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "rexelle-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-b9de437c-web.jpg",
+   "download": "01-Home-Feed-b9de437c.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "b9de437cda7690761880102b2d2a0720febafb7deb93bc26bc8749a733ff8050",
+   "bytes": 289179,
+   "download_bytes": 289179,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:42368c8d180b",
+   "added": "2026-12-22T01:57:12Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-cdaf133f-web.jpg",
+   "download": "02-Full-Screen-cdaf133f.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "cdaf133f5d5297f2c4e0a1c106bbdd928bf7550b982c9b99bf2481ee82ebe21b",
+   "bytes": 268695,
+   "download_bytes": 268695,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:42368c8d180b",
+   "added": "2026-12-22T01:57:12Z",
+   "updated": null
+  }
+ ],
+ "title": "Rexelle Properties on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/rexelle-ad/",
+ "updated": "2026-12-22T01:57:12Z",
+ "version": "81d657de64ce96c2"
+}
