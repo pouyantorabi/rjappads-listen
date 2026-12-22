@@ -1,0 +1,29 @@
+{
+ "made_by": "share_page",
+ "slug": "rose",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Rose small",
+   "key": "rose-small",
+   "kind": "picture",
+   "show": "01-Rose-small-6e8cb793-web.jpg",
+   "download": "01-Rose-small-6e8cb793.jpg",
+   "download_as": "Rose small.jpg",
+   "sha256": "6e8cb79323eaf6acd9fa48af718609728557b9d888f367f33fede882f985aff2",
+   "bytes": 7536,
+   "download_bytes": 7536,
+   "width": 160,
+   "height": 160,
+   "source": "folder:9d6dadbee5ee",
+   "added": "2026-12-22T01:29:18Z",
+   "updated": null
+  }
+ ],
+ "title": "Rose, RJ Advertising",
+ "by": "RJ Advertising",
+ "note": "Rose is our AI sales assistant.",
+ "url": "https://listen.rjappads.com/rose/",
+ "updated": "2026-12-22T01:29:18Z",
+ "version": "15cddeed90497645"
+}
