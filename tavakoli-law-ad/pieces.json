@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "tavakoli-law-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-ff0bf74c-web.jpg",
+   "download": "01-Home-Feed-ff0bf74c.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "ff0bf74c225d4662b9942318e7ef467d4f9b42ef3ba6afc020563a4a2c757ff8",
+   "bytes": 198696,
+   "download_bytes": 198696,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:9326a280df1d",
+   "added": "2026-12-22T01:27:25Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-a66bc55e-web.jpg",
+   "download": "02-Full-Screen-a66bc55e.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "a66bc55e230eaaa53d0279091800faec3d0a4de90ef8e1c6810ae5ede61dbb25",
+   "bytes": 180875,
+   "download_bytes": 180875,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:9326a280df1d",
+   "added": "2026-12-22T01:27:25Z",
+   "updated": null
+  }
+ ],
+ "title": "The Neema Tavakoli Law Group on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/tavakoli-law-ad/",
+ "updated": "2026-12-22T01:27:25Z",
+ "version": "90f7f569539751fe"
+}
