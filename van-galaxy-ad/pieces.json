@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "van-galaxy-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-5f6acba4-web.jpg",
+   "download": "01-Home-Feed-5f6acba4.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "5f6acba41fa0db8e7f76d1e30f23da2da7b47e8807b1dae57699861f12564e17",
+   "bytes": 257413,
+   "download_bytes": 257413,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:3fd2baee7f08",
+   "added": "2026-12-22T01:18:16Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-01432cd8-web.jpg",
+   "download": "02-Full-Screen-01432cd8.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "01432cd80c33c0b3e7fac150314ebf54b766909b8564eeb70a0499ec812a8c57",
+   "bytes": 249713,
+   "download_bytes": 249713,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:3fd2baee7f08",
+   "added": "2026-12-22T01:18:16Z",
+   "updated": null
+  }
+ ],
+ "title": "Van Galaxy on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/van-galaxy-ad/",
+ "updated": "2026-12-22T01:18:16Z",
+ "version": "8dcccb22e4731eed"
+}
