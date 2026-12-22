@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "oyna-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-5592deec-web.jpg",
+   "download": "01-Home-Feed-5592deec.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "5592deecbf72d7b9bfa3647ad90c430667a975b3c87e60ae941ec4d6c831de01",
+   "bytes": 272607,
+   "download_bytes": 272607,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:24:19Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-dd3c7477-web.jpg",
+   "download": "02-Full-Screen-dd3c7477.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "dd3c7477b8493846a2360c536f051039ea6def185f6cfdf8125f00d2fba4d2a3",
+   "bytes": 307735,
+   "download_bytes": 307735,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-22-new-business-samples",
+   "added": "2026-12-22T05:24:19Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Oyna Natural Foods",
+ "by": "RJ Advertising",
+ "note": "An example of how your ad could look on Radio Javan. One picture for the Home Feed, one for Full Screen. Nothing runs unless you ask.",
+ "url": "https://listen.rjappads.com/oyna-radio-javan-ad/",
+ "updated": "2026-12-22T05:24:19Z",
+ "version": "afb6fa1bc1362162"
+}
