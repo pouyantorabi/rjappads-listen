@@ -25,12 +25,46 @@
      "name": "Rose small"
     }
    ]
+  },
+  {
+   "n": 2,
+   "name": "Rose badge",
+   "key": "rose-badge",
+   "kind": "picture",
+   "show": "02-Rose-badge-9cfcfd56-web.jpg",
+   "download": "02-Rose-badge-9cfcfd56.png",
+   "download_as": "Rose badge.png",
+   "sha256": "9cfcfd56d7dd64ab8ef2b19b0c6e47c5b6b361c0bd71225963328d2c64f9d64f",
+   "bytes": 114942,
+   "download_bytes": 114942,
+   "width": 288,
+   "height": 288,
+   "source": "folder:9d6dadbee5ee",
+   "added": "2026-12-22T01:43:11Z",
+   "updated": null
+  },
+  {
+   "n": 3,
+   "name": "icon x",
+   "key": "icon-x",
+   "kind": "picture",
+   "show": "03-icon-x-e2dde832-web.jpg",
+   "download": "03-icon-x-e2dde832.png",
+   "download_as": "icon x.png",
+   "sha256": "e2dde832b01395b8302aa1bdbb0740b4f2d2a6ca0b9dd611a79b622c407186a6",
+   "bytes": 2228,
+   "download_bytes": 2228,
+   "width": 60,
+   "height": 60,
+   "source": "folder:9d6dadbee5ee",
+   "added": "2026-12-22T01:43:11Z",
+   "updated": null
   }
  ],
  "title": "Rose, RJ Advertising",
  "by": "RJ Advertising",
  "note": "Rose is our AI sales assistant.",
  "url": "https://listen.rjappads.com/rose/",
- "updated": "2026-12-22T01:31:46Z",
- "version": "2edcbd47e13fa2aa"
+ "updated": "2026-12-22T01:43:11Z",
+ "version": "d619bf2cb3b96b00"
 }
