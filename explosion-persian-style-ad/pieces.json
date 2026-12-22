@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "explosion-persian-style-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-020dea6f-web.jpg",
+   "download": "01-Home-Feed-020dea6f.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "020dea6f65d7d0830dd575df4712c6fe5282be74769ea2bc16067775884142ca",
+   "bytes": 287302,
+   "download_bytes": 287302,
+   "width": 1200,
+   "height": 1200,
+   "source": "folder:27ab7b8c9a30",
+   "added": "2026-12-22T01:22:57Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-041b336b-web.jpg",
+   "download": "02-Full-Screen-041b336b.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "041b336b7e8bcb8aeefa797213e9a0b1d9f3999d327c00599e4cd3814b82fd00",
+   "bytes": 316083,
+   "download_bytes": 316083,
+   "width": 1080,
+   "height": 1920,
+   "source": "folder:27ab7b8c9a30",
+   "added": "2026-12-22T01:22:57Z",
+   "updated": null
+  }
+ ],
+ "title": "Explosion Persian Style on Radio Javan",
+ "by": "RJ Advertising",
+ "note": "Your ad, ready to run: one for the Home Feed and one for Full Screen.",
+ "url": "https://listen.rjappads.com/explosion-persian-style-ad/",
+ "updated": "2026-12-22T01:22:57Z",
+ "version": "d909b7041ee29a5b"
+}
