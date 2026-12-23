@@ -145,12 +145,30 @@
    "source": "2026-12-23-winback-harmony-cartmart",
    "added": "2026-12-23T04:37:13Z",
    "updated": null
+  },
+  {
+   "n": 9,
+   "name": "How it looks in the app (mock-up)",
+   "key": "how-it-looks-in-the-app-mock-up",
+   "kind": "picture",
+   "show": "09-How-it-looks-in-the-app-mock-up-1eb77058-web.jpg",
+   "download": "09-How-it-looks-in-the-app-mock-up-1eb77058.png",
+   "download_as": "How it looks in the app (mock-up).png",
+   "sha256": "1eb77058a611de6e36d822d96a822f8ba2836925540a187314c7efa1c089c92b",
+   "bytes": 1823313,
+   "download_bytes": 1823313,
+   "width": 1200,
+   "height": 1078,
+   "group": "In the app",
+   "source": "2026-12-23-winback-harmony-cartmart",
+   "added": "2026-12-23T05:10:31Z",
+   "updated": null
   }
  ],
  "title": "Example ads for Harmony’s Floral & Gifts",
  "by": "RJ Advertising",
  "note": "Two ideas, one for Valentine’s and one for Norooz, in English and in Farsi. One picture for the Home Feed, one for Full Screen.",
  "url": "https://listen.rjappads.com/harmonys-floral-radio-javan-ad/",
- "updated": "2026-12-23T04:37:13Z",
- "version": "4e49e2d9c23453a7"
+ "updated": "2026-12-23T05:10:31Z",
+ "version": "430f0bd87f0e55f0"
 }
