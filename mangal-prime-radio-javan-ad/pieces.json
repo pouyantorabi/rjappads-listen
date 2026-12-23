@@ -43,42 +43,56 @@
    "name": "Home Feed in Farsi",
    "key": "home-feed-in-farsi",
    "kind": "picture",
-   "show": "03-Home-Feed-in-Farsi-6cf7b93e-web.jpg",
-   "download": "03-Home-Feed-in-Farsi-6cf7b93e.jpg",
+   "show": "03-Home-Feed-in-Farsi-c8ff3b49-web.jpg",
+   "download": "03-Home-Feed-in-Farsi-c8ff3b49.jpg",
    "download_as": "Home Feed in Farsi.jpg",
-   "sha256": "6cf7b93e081ae134e5fc3a4bf414e1b22b921c0d5d4ca3aa79762b3d3da94f86",
-   "bytes": 345903,
-   "download_bytes": 345903,
+   "sha256": "c8ff3b49a52ba9fbd6f16082289be7aaa0eb96923ceeaf0a258a08c3dac091c0",
+   "bytes": 347390,
+   "download_bytes": 347390,
    "width": 1200,
    "height": 1200,
    "group": "In Farsi",
    "source": "2026-12-23-toronto-ad-pictures",
    "added": "2026-12-23T04:09:23Z",
-   "updated": null
+   "updated": "2026-12-23T05:03:51Z",
+   "before": [
+    {
+     "sha256": "6cf7b93e081ae134e5fc3a4bf414e1b22b921c0d5d4ca3aa79762b3d3da94f86",
+     "until": "2026-12-23T05:03:51Z",
+     "name": "Home Feed in Farsi"
+    }
+   ]
   },
   {
    "n": 4,
    "name": "Full Screen in Farsi",
    "key": "full-screen-in-farsi",
    "kind": "picture",
-   "show": "04-Full-Screen-in-Farsi-b39c2990-web.jpg",
-   "download": "04-Full-Screen-in-Farsi-b39c2990.jpg",
+   "show": "04-Full-Screen-in-Farsi-3b5d7f34-web.jpg",
+   "download": "04-Full-Screen-in-Farsi-3b5d7f34.jpg",
    "download_as": "Full Screen in Farsi.jpg",
-   "sha256": "b39c299068ba5ed5fe4ef0330a0b4c21881da4843ee85bf4128fd25b1fb06b3d",
-   "bytes": 372918,
-   "download_bytes": 372918,
+   "sha256": "3b5d7f340ded2bb4765a0ff5c16ce2e6c41bed99ddad30ccc4640b636f1c98d2",
+   "bytes": 374790,
+   "download_bytes": 374790,
    "width": 1080,
    "height": 1920,
    "group": "In Farsi",
    "source": "2026-12-23-toronto-ad-pictures",
    "added": "2026-12-23T04:09:23Z",
-   "updated": null
+   "updated": "2026-12-23T05:03:51Z",
+   "before": [
+    {
+     "sha256": "b39c299068ba5ed5fe4ef0330a0b4c21881da4843ee85bf4128fd25b1fb06b3d",
+     "until": "2026-12-23T05:03:51Z",
+     "name": "Full Screen in Farsi"
+    }
+   ]
   }
  ],
  "title": "An example ad for Mangal Prime",
  "by": "RJ Advertising",
  "note": "Your ad in English first, and the same ad in Farsi below. One picture for the Home Feed, one for Full Screen.",
  "url": "https://listen.rjappads.com/mangal-prime-radio-javan-ad/",
- "updated": "2026-12-23T04:09:23Z",
- "version": "c975a6b9bdc7b6cc"
+ "updated": "2026-12-23T05:03:51Z",
+ "version": "aac98f18fa3b2ab8"
 }
