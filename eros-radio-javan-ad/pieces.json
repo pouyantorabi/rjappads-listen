@@ -1,0 +1,61 @@
+{
+ "made_by": "share_page",
+ "slug": "eros-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Your audio ad",
+   "key": "your-audio-ad",
+   "kind": "audio",
+   "show": "01-Your-audio-ad-d0d49583.mp3",
+   "download": "01-Your-audio-ad-d0d49583.mp3",
+   "download_as": "Your audio ad.mp3",
+   "sha256": "d0d49583c07321f29317af65007d5d250b2d43ca9c962e457548f3fa49cc7bc1",
+   "bytes": 790893,
+   "download_bytes": 790893,
+   "source": "folder:73e7f9449ea7",
+   "added": "2026-12-23T17:39:19Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Your picture on the home screen",
+   "key": "your-picture-on-the-home-screen",
+   "kind": "picture",
+   "show": "02-Your-picture-on-the-home-screen-6e61457a-web.jpg",
+   "download": "02-Your-picture-on-the-home-screen-6e61457a.png",
+   "download_as": "Your picture on the home screen.png",
+   "sha256": "6e61457a9f4aac964fe68230ee609adda0b66c4b7d19fd66ab4d321341fd576d",
+   "bytes": 1385680,
+   "download_bytes": 1385680,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-five-new-ads",
+   "added": "2026-12-23T17:39:19Z",
+   "updated": null
+  },
+  {
+   "n": 3,
+   "name": "Your picture, full screen",
+   "key": "your-picture,-full-screen",
+   "kind": "picture",
+   "show": "03-Your-picture-full-screen-6f54765c-web.jpg",
+   "download": "03-Your-picture-full-screen-6f54765c.png",
+   "download_as": "Your picture, full screen.png",
+   "sha256": "6f54765cd7f30b76139756fa9ae496ffb01c646f51b8faacd4e3df70dbcc4487",
+   "bytes": 1777747,
+   "download_bytes": 1777747,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-five-new-ads",
+   "added": "2026-12-23T17:39:19Z",
+   "updated": null
+  }
+ ],
+ "title": "Your Radio Javan ad, EROS Expert",
+ "by": "Rose, RJ Advertising",
+ "note": null,
+ "url": "https://listen.rjappads.com/eros-radio-javan-ad/",
+ "updated": "2026-12-23T17:39:19Z",
+ "version": "36afb98c2ab32c7e"
+}
