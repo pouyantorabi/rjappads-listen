@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "arnika-visa-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-7a001be0-web.jpg",
+   "download": "01-Home-Feed-7a001be0.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "7a001be00e56a0770f129db89d25d6e009bf1d32864f519e6e8e7b38eacd6602",
+   "bytes": 194894,
+   "download_bytes": 194894,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:03:29Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-c3ee8c90-web.jpg",
+   "download": "02-Full-Screen-c3ee8c90.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "c3ee8c90c55b7e32808a4a4e7d4d490d3338e0eb95244170f80537bc1df10745",
+   "bytes": 238665,
+   "download_bytes": 238665,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:03:29Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Arnika Visa Solutions",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/arnika-visa-radio-javan-ad/",
+ "updated": "2026-12-23T08:03:29Z",
+ "version": "8cf2c2fb6dacddf4"
+}
