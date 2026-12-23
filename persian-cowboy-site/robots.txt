@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://persiancowboy.com/sitemap.xml
