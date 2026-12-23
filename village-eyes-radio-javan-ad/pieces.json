@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "village-eyes-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-38859c94-web.jpg",
+   "download": "01-Home-Feed-38859c94.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "38859c941567dad00be079e7138175dfdbe61212d96b5ceab494f364bd769e8c",
+   "bytes": 216077,
+   "download_bytes": 216077,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:58:08Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-f9e5c2be-web.jpg",
+   "download": "02-Full-Screen-f9e5c2be.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "f9e5c2be5b39b7dbb2309aa8053c6353b7444c47a4cc57038cbc0b5e60d3d13e",
+   "bytes": 221114,
+   "download_bytes": 221114,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:58:08Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Village Eyes Optometry",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/village-eyes-radio-javan-ad/",
+ "updated": "2026-12-23T07:58:08Z",
+ "version": "d2a628e85cadb937"
+}
