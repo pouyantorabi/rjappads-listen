@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "meshkin-medical-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-d2ad04f8-web.jpg",
+   "download": "01-Home-Feed-d2ad04f8.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "d2ad04f80d9f82d8f1f71b730f98ee574675bdd607a422fecba14e11d1518819",
+   "bytes": 156248,
+   "download_bytes": 156248,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:56:26Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-e4583ed1-web.jpg",
+   "download": "02-Full-Screen-e4583ed1.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "e4583ed1383c53191cf562e6cf2fe8c346d25b95e3347ae5edc93977afcdca30",
+   "bytes": 172482,
+   "download_bytes": 172482,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:56:26Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Meshkin Medical",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/meshkin-medical-radio-javan-ad/",
+ "updated": "2026-12-23T07:56:26Z",
+ "version": "202b50d6e0faf736"
+}
