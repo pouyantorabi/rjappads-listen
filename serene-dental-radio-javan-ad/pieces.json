@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "serene-dental-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-919cef3f-web.jpg",
+   "download": "01-Home-Feed-919cef3f.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "919cef3f51f738a2e61e17cb9ac0df70b643c953c361b07ec7e85de20295a360",
+   "bytes": 128892,
+   "download_bytes": 128892,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:54:44Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-e041d181-web.jpg",
+   "download": "02-Full-Screen-e041d181.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "e041d18124782f770859d19a4319fd95141b21e49c8951de9acda9c56aa04d1e",
+   "bytes": 164579,
+   "download_bytes": 164579,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-23-la-sample-ads",
+   "added": "2026-12-23T07:54:44Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Serene Dental Center",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/serene-dental-radio-javan-ad/",
+ "updated": "2026-12-23T07:54:44Z",
+ "version": "b359c6b2d8c584cd"
+}
