@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "ontario-real-estate-tutor-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-3d3a716a-web.jpg",
+   "download": "01-Home-Feed-3d3a716a.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "3d3a716ae47e10867341a5a320bee6da1df53d13a37bf8d40d18552a647cccc0",
+   "bytes": 210543,
+   "download_bytes": 210543,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:09:47Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-677e09ac-web.jpg",
+   "download": "02-Full-Screen-677e09ac.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "677e09ac81c31ca2e8cc265ad40220ff19e4ca96e12d4b0cccbdd45925b1607f",
+   "bytes": 250550,
+   "download_bytes": 250550,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:09:47Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Ontario Real Estate Tutor",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/ontario-real-estate-tutor-radio-javan-ad/",
+ "updated": "2026-12-23T08:09:47Z",
+ "version": "5d030e6f70fabd5e"
+}
