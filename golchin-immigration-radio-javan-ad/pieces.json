@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "golchin-immigration-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-b68b55a7-web.jpg",
+   "download": "01-Home-Feed-b68b55a7.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "b68b55a72fdb6a6ca85f20cc7cce55940bed97e60d174ec6d6b7a371f0031474",
+   "bytes": 254758,
+   "download_bytes": 254758,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:01:47Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-6198d6c8-web.jpg",
+   "download": "02-Full-Screen-6198d6c8.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "6198d6c8d850a5ce68d6f446718b5f0f738cc8a94db21249fdd947b4a6d0e2b7",
+   "bytes": 276572,
+   "download_bytes": 276572,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:01:47Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Golchin Immigration",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/golchin-immigration-radio-javan-ad/",
+ "updated": "2026-12-23T08:01:47Z",
+ "version": "000d868f41accdbe"
+}
