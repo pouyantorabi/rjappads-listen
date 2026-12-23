@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "roots-hair-salon-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-daa3dd63-web.jpg",
+   "download": "01-Home-Feed-daa3dd63.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "daa3dd6326b1c20e326613d09343223104052efbc70dcf9fc2d1cc3006cd89bc",
+   "bytes": 258829,
+   "download_bytes": 258829,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:06:23Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-f7ab3420-web.jpg",
+   "download": "02-Full-Screen-f7ab3420.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "f7ab3420817c915bb7115afb24a5f5c0e210f633c115afa1d74dae24ba27392e",
+   "bytes": 198215,
+   "download_bytes": 198215,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:06:23Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Roots Hair Salon",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/roots-hair-salon-radio-javan-ad/",
+ "updated": "2026-12-23T08:06:23Z",
+ "version": "9e675b93cd0e0660"
+}
