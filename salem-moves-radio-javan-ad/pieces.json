@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "salem-moves-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Option 1: one photo, your headline",
+   "key": "option-1:-one-photo,-your-headline",
+   "kind": "picture",
+   "show": "01-Option-1-one-photo-your-headline-74bb70a6-web.jpg",
+   "download": "01-Option-1-one-photo-your-headline-74bb70a6.png",
+   "download_as": "Option 1: one photo, your headline.png",
+   "sha256": "74bb70a6261f937aab676d70015623cbb6253c15f159a6ed549a834f8f546bca",
+   "bytes": 874282,
+   "download_bytes": 874282,
+   "width": 1200,
+   "height": 1200,
+   "group": "Home Feed",
+   "source": "folder:4f36565d9c56",
+   "added": "2026-12-23T14:43:49Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Option 2: your classes",
+   "key": "option-2:-your-classes",
+   "kind": "picture",
+   "show": "02-Option-2-your-classes-75154242-web.jpg",
+   "download": "02-Option-2-your-classes-75154242.png",
+   "download_as": "Option 2: your classes.png",
+   "sha256": "75154242e64b19ef1e508c7957d30000b4fa0c2ca153ef116149e6dc40ce48d1",
+   "bytes": 793102,
+   "download_bytes": 793102,
+   "width": 1200,
+   "height": 1200,
+   "group": "Home Feed",
+   "source": "folder:4f36565d9c56",
+   "added": "2026-12-23T14:43:49Z",
+   "updated": null
+  }
+ ],
+ "title": "Salem Moves: two Home Feed pictures to choose from",
+ "by": "RJ Advertising",
+ "note": "Two options for your Home Feed ad, 1200 x 1200. Use either as it is, or tell me what to change. The title and text to paste in are in my email.",
+ "url": "https://listen.rjappads.com/salem-moves-radio-javan-ad/",
+ "updated": "2026-12-23T14:43:49Z",
+ "version": "191ed455bdb2bb88"
+}
