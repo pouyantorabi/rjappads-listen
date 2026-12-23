@@ -1,0 +1,61 @@
+{
+ "made_by": "share_page",
+ "slug": "parto-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Your audio ad",
+   "key": "your-audio-ad",
+   "kind": "audio",
+   "show": "01-Your-audio-ad-7f0286ad.mp3",
+   "download": "01-Your-audio-ad-7f0286ad.mp3",
+   "download_as": "Your audio ad.mp3",
+   "sha256": "7f0286ad1d66e4d0d42ad07b4d904ec61709ee7673af2b53b4c2c8718bc8576b",
+   "bytes": 721197,
+   "download_bytes": 721197,
+   "source": "folder:5f428af2b6cf",
+   "added": "2026-12-23T17:36:23Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Your picture on the home screen",
+   "key": "your-picture-on-the-home-screen",
+   "kind": "picture",
+   "show": "02-Your-picture-on-the-home-screen-12abaa13-web.jpg",
+   "download": "02-Your-picture-on-the-home-screen-12abaa13.png",
+   "download_as": "Your picture on the home screen.png",
+   "sha256": "12abaa13748cc721b3d7274b8e26edf2dd19887cd99bf7c6fec42a9470d6464f",
+   "bytes": 1151893,
+   "download_bytes": 1151893,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-five-new-ads",
+   "added": "2026-12-23T17:36:23Z",
+   "updated": null
+  },
+  {
+   "n": 3,
+   "name": "Your picture, full screen",
+   "key": "your-picture,-full-screen",
+   "kind": "picture",
+   "show": "03-Your-picture-full-screen-97d512b6-web.jpg",
+   "download": "03-Your-picture-full-screen-97d512b6.png",
+   "download_as": "Your picture, full screen.png",
+   "sha256": "97d512b61858f96f34b2adb9c9b07e3af6f26ee90c257fbbc1791e4d1dddb88a",
+   "bytes": 722834,
+   "download_bytes": 722834,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-five-new-ads",
+   "added": "2026-12-23T17:36:23Z",
+   "updated": null
+  }
+ ],
+ "title": "Your Radio Javan ad, Parto Hojjati",
+ "by": "Rose, RJ Advertising",
+ "note": null,
+ "url": "https://listen.rjappads.com/parto-radio-javan-ad/",
+ "updated": "2026-12-23T17:36:23Z",
+ "version": "d2036ef6f3a4c01a"
+}
