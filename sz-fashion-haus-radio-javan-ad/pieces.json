@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "sz-fashion-haus-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-5977eca2-web.jpg",
+   "download": "01-Home-Feed-5977eca2.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "5977eca2c9bdaae9a92ef523b9938ebfe21717686a80716efd47a9a9789770ee",
+   "bytes": 111024,
+   "download_bytes": 111024,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:08:05Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-d8a0abc7-web.jpg",
+   "download": "02-Full-Screen-d8a0abc7.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "d8a0abc79137e46d326b58692b9c49848317115324d32153d0e60590091902df",
+   "bytes": 128289,
+   "download_bytes": 128289,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:08:05Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Fashion Haus and Cafe Mode by SZ",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/sz-fashion-haus-radio-javan-ad/",
+ "updated": "2026-12-23T08:08:05Z",
+ "version": "3f849238fa8599c5"
+}
