@@ -1,0 +1,46 @@
+{
+ "made_by": "share_page",
+ "slug": "uniqop-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-28a1cd5e-web.jpg",
+   "download": "01-Home-Feed-28a1cd5e.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "28a1cd5eb472a80aff2a91fe3ffcade17f9fc96e563d10e4f3428a6cba1bdc2d",
+   "bytes": 210619,
+   "download_bytes": 210619,
+   "width": 1200,
+   "height": 1200,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:04:41Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-9da3344a-web.jpg",
+   "download": "02-Full-Screen-9da3344a.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "9da3344a8547e992a31888489dee86fd7f00cefdc9b31220a71cd6f3b1844a98",
+   "bytes": 215518,
+   "download_bytes": 215518,
+   "width": 1080,
+   "height": 1920,
+   "source": "2026-12-23-january-sample-ads",
+   "added": "2026-12-23T08:04:41Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for UNIQOP",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/uniqop-radio-javan-ad/",
+ "updated": "2026-12-23T08:04:41Z",
+ "version": "6ca9745865ba443b"
+}
