@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "booboo-accounting-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-1a33903e-web.jpg",
+   "download": "01-Home-Feed-1a33903e.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "1a33903e18f5a01a354324caae3f912a6f7e998c9c441fd789b9f7fae70ed4d7",
+   "bytes": 165986,
+   "download_bytes": 165986,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:07:56Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-a442f763-web.jpg",
+   "download": "02-Full-Screen-a442f763.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "a442f7630335021f858134da363e48a62a2eaf1cf917a73835852647f0c7ce40",
+   "bytes": 188371,
+   "download_bytes": 188371,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:07:56Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Booboo Accounting Services Inc.",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/booboo-accounting-radio-javan-ad/",
+ "updated": "2026-12-25T00:07:56Z",
+ "version": "9b9f58344ea91e5a"
+}
