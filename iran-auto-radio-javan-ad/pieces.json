@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "iran-auto-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-614311fb-web.jpg",
+   "download": "01-Home-Feed-614311fb.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "614311fbc1cf2953afc1768629a4c980216f95b97ba48b2d4a830f630c27866f",
+   "bytes": 162032,
+   "download_bytes": 162032,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:13:56Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-b1667f48-web.jpg",
+   "download": "02-Full-Screen-b1667f48.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "b1667f481cb51c407847f97b813086daba1c5a312becb0a27d3b994460355589",
+   "bytes": 192246,
+   "download_bytes": 192246,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:13:56Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Iran Auto Service",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/iran-auto-radio-javan-ad/",
+ "updated": "2026-12-25T00:13:56Z",
+ "version": "6f4ff62b10dcddf5"
+}
