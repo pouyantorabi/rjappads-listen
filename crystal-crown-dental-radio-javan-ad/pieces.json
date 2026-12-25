@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "crystal-crown-dental-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-605e4316-web.jpg",
+   "download": "01-Home-Feed-605e4316.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "605e43168c69bf620235bd19aff1d05066f3b352c9983cda474032f14336a2b4",
+   "bytes": 184081,
+   "download_bytes": 184081,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:22:30Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-7e65b4cd-web.jpg",
+   "download": "02-Full-Screen-7e65b4cd.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "7e65b4cde446c8a0a6759b95735e1a531f41be230faa1cf25c03c37f0272a358",
+   "bytes": 200947,
+   "download_bytes": 200947,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:22:30Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Crystal Crown Dental",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/crystal-crown-dental-radio-javan-ad/",
+ "updated": "2026-12-25T00:22:30Z",
+ "version": "734097fd62f2081e"
+}
