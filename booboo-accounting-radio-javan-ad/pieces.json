@@ -37,12 +37,48 @@
    "source": "2026-12-24-new-leads-ca",
    "added": "2026-12-25T00:07:56Z",
    "updated": null
+  },
+  {
+   "n": 3,
+   "name": "Home Feed in Farsi",
+   "key": "home-feed-in-farsi",
+   "kind": "picture",
+   "show": "03-Home-Feed-in-Farsi-e9aa0366-web.jpg",
+   "download": "03-Home-Feed-in-Farsi-e9aa0366.jpg",
+   "download_as": "Home Feed in Farsi.jpg",
+   "sha256": "e9aa03664ca6850ba959e71f584840fdf186598d83ce14ca54fedee34c09d34b",
+   "bytes": 146513,
+   "download_bytes": 146513,
+   "width": 1200,
+   "height": 1200,
+   "group": "In Farsi",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:18:20Z",
+   "updated": null
+  },
+  {
+   "n": 4,
+   "name": "Full Screen in Farsi",
+   "key": "full-screen-in-farsi",
+   "kind": "picture",
+   "show": "04-Full-Screen-in-Farsi-67df7131-web.jpg",
+   "download": "04-Full-Screen-in-Farsi-67df7131.jpg",
+   "download_as": "Full Screen in Farsi.jpg",
+   "sha256": "67df713115fc8488aff48b594fe5449d3433ab47556ad9ced287603d16ad05ff",
+   "bytes": 169532,
+   "download_bytes": 169532,
+   "width": 1080,
+   "height": 1920,
+   "group": "In Farsi",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:18:20Z",
+   "updated": null
   }
  ],
  "title": "An example ad for Booboo Accounting Services Inc.",
  "by": "RJ Advertising",
- "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "note": "Your ad in English first, and the same ad in Farsi below. One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
  "url": "https://listen.rjappads.com/booboo-accounting-radio-javan-ad/",
- "updated": "2026-12-25T00:07:56Z",
- "version": "9b9f58344ea91e5a"
+ "updated": "2026-12-25T00:18:20Z",
+ "version": "b03aa4fff62a5473"
 }
