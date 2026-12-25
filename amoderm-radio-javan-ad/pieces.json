@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "amoderm-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-bd4cae3a-web.jpg",
+   "download": "01-Home-Feed-bd4cae3a.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "bd4cae3ab54a86393c51782e661ab2238a3e72e3bb7689c1bbe705e6bc63308f",
+   "bytes": 199820,
+   "download_bytes": 199820,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:35:18Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-428ae61b-web.jpg",
+   "download": "02-Full-Screen-428ae61b.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "428ae61b2664a73615fd3d9aa22fd32ca5e9eea9966580f78bff2ef96885ddb8",
+   "bytes": 237367,
+   "download_bytes": 237367,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:35:18Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Amoderm Cosmetic & Wellness Medical Center",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/amoderm-radio-javan-ad/",
+ "updated": "2026-12-25T00:35:18Z",
+ "version": "0b8382bbc9efc5a5"
+}
