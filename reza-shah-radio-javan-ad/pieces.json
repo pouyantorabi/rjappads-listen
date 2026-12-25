@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "reza-shah-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-d84758c3-web.jpg",
+   "download": "01-Home-Feed-d84758c3.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "d84758c39d61a738f7f480cc9474bcb25d2253d359461b8b7367cf3e24238bff",
+   "bytes": 170504,
+   "download_bytes": 170504,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:28:05Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-683a1e7a-web.jpg",
+   "download": "02-Full-Screen-683a1e7a.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "683a1e7ac2004396d47bad4cf9724465fa9399b7d4dfe59f4e305f6acb02eb1a",
+   "bytes": 196404,
+   "download_bytes": 196404,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:28:05Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Reza Shah Financial & Insurance Services",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/reza-shah-radio-javan-ad/",
+ "updated": "2026-12-25T00:28:05Z",
+ "version": "1c530440d6ef811f"
+}
