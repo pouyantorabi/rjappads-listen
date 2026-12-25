@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "david-and-sons-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-8b736b46-web.jpg",
+   "download": "01-Home-Feed-8b736b46.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "8b736b461c225e07bbb3f405402df43eb596532eaa712035255ec335d6cbf941",
+   "bytes": 210371,
+   "download_bytes": 210371,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:44:08Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-0a842a42-web.jpg",
+   "download": "02-Full-Screen-0a842a42.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "0a842a42686f9db1101eaef54bdaac5f33b12374eff98a488d951bb15024bba5",
+   "bytes": 220378,
+   "download_bytes": 220378,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:44:08Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for David & Sons Fine Jewelers",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/david-and-sons-radio-javan-ad/",
+ "updated": "2026-12-25T00:44:08Z",
+ "version": "0c1b905a075bbfc0"
+}
