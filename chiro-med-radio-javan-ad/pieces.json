@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "chiro-med-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-8f8714e3-web.jpg",
+   "download": "01-Home-Feed-8f8714e3.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "8f8714e377988b1a8d32e83109d2c2d455f03af5e4956bc1a1fbc1fcd736d270",
+   "bytes": 195660,
+   "download_bytes": 195660,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:11:00Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-ebedc4b7-web.jpg",
+   "download": "02-Full-Screen-ebedc4b7.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "ebedc4b75e3546d045c1c6c7f1fe7bd3a4112bb5e23e03eebfa4b44cef297fa1",
+   "bytes": 205275,
+   "download_bytes": 205275,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:11:00Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Chiro-Med Rehab Centre",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/chiro-med-radio-javan-ad/",
+ "updated": "2026-12-25T00:11:00Z",
+ "version": "0a6285c304521ea5"
+}
