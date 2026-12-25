@@ -37,12 +37,48 @@
    "source": "2026-12-24-new-leads-ca",
    "added": "2026-12-25T00:09:16Z",
    "updated": null
+  },
+  {
+   "n": 3,
+   "name": "Home Feed in Farsi",
+   "key": "home-feed-in-farsi",
+   "kind": "picture",
+   "show": "03-Home-Feed-in-Farsi-ee76fd4d-web.jpg",
+   "download": "03-Home-Feed-in-Farsi-ee76fd4d.jpg",
+   "download_as": "Home Feed in Farsi.jpg",
+   "sha256": "ee76fd4d1b19fe267f9bb70b57416fa15c5c3a7689d821bd094e12af7f6f6b75",
+   "bytes": 210649,
+   "download_bytes": 210649,
+   "width": 1200,
+   "height": 1200,
+   "group": "In Farsi",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:19:32Z",
+   "updated": null
+  },
+  {
+   "n": 4,
+   "name": "Full Screen in Farsi",
+   "key": "full-screen-in-farsi",
+   "kind": "picture",
+   "show": "04-Full-Screen-in-Farsi-0aaa5b74-web.jpg",
+   "download": "04-Full-Screen-in-Farsi-0aaa5b74.jpg",
+   "download_as": "Full Screen in Farsi.jpg",
+   "sha256": "0aaa5b7456d9c56309e8a97c75df2bc163107ea985e1fd49565af25a35e04353",
+   "bytes": 203059,
+   "download_bytes": 203059,
+   "width": 1080,
+   "height": 1920,
+   "group": "In Farsi",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:19:32Z",
+   "updated": null
   }
  ],
  "title": "An example ad for Eivan Persian Kitchen + Bar",
  "by": "RJ Advertising",
- "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "note": "Your ad in English first, and the same ad in Farsi below. One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
  "url": "https://listen.rjappads.com/eivan-radio-javan-ad/",
- "updated": "2026-12-25T00:09:16Z",
- "version": "f25f185489f415db"
+ "updated": "2026-12-25T00:19:32Z",
+ "version": "2e73690972b85999"
 }
