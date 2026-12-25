@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "encino-dentistry-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-cea93fd1-web.jpg",
+   "download": "01-Home-Feed-cea93fd1.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "cea93fd171c970888e71bc03ccc3ab4f56d58a01340339f5df9e5febc15ada1c",
+   "bytes": 367048,
+   "download_bytes": 367048,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:32:50Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-a29c56fb-web.jpg",
+   "download": "02-Full-Screen-a29c56fb.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "a29c56fbe4903d25d0291635087e94169db6e54fcc726b0a6f0c032b66312a03",
+   "bytes": 364476,
+   "download_bytes": 364476,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:32:50Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Encino Dentistry",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/encino-dentistry-radio-javan-ad/",
+ "updated": "2026-12-25T00:32:50Z",
+ "version": "823173d91654a8d1"
+}
