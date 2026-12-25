@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "cura-eyecare-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-9507650e-web.jpg",
+   "download": "01-Home-Feed-9507650e.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "9507650ea33176659c5cf889b4c0f2e0ba7c44656cb56f54546d7f2821a4fbfc",
+   "bytes": 187225,
+   "download_bytes": 187225,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:12:13Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-5b4534be-web.jpg",
+   "download": "02-Full-Screen-5b4534be.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "5b4534beae5eee352716c5119363bd74ad953d574b90ba360ec6b5dbe88037f9",
+   "bytes": 225613,
+   "download_bytes": 225613,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:12:13Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for CURA EyeCare Optometry",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/cura-eyecare-radio-javan-ad/",
+ "updated": "2026-12-25T00:12:13Z",
+ "version": "ea5b4137c42df14c"
+}
