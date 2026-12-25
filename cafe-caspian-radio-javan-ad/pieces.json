@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "cafe-caspian-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-604ba5d7-web.jpg",
+   "download": "01-Home-Feed-604ba5d7.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "604ba5d7627277cbd5529dbc961341c514ca537d2a6185fc5f10e525e3c2e4e7",
+   "bytes": 269182,
+   "download_bytes": 269182,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:42:54Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-7f46a681-web.jpg",
+   "download": "02-Full-Screen-7f46a681.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "7f46a681fe5e91b39b6df56f7a6449323deb5cb7e90991034afd9e624b3ea12a",
+   "bytes": 293934,
+   "download_bytes": 293934,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:42:54Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Cafe Caspian",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/cafe-caspian-radio-javan-ad/",
+ "updated": "2026-12-25T00:42:54Z",
+ "version": "acd7d00ba9f1bb27"
+}
