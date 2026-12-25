@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "bayshield-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-d4ad1a91-web.jpg",
+   "download": "01-Home-Feed-d4ad1a91.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "d4ad1a91b9b63889e64dcd7c47c80de176323c13fc21cc657bbe4367a0327bb2",
+   "bytes": 178078,
+   "download_bytes": 178078,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:26:52Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-f3d74059-web.jpg",
+   "download": "02-Full-Screen-f3d74059.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "f3d740593e870b41abc594ddbf73a462ab0a7b679374de147974ed918756e2cd",
+   "bytes": 230316,
+   "download_bytes": 230316,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ads",
+   "added": "2026-12-25T00:26:52Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Bayshield Insurance Services",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/bayshield-radio-javan-ad/",
+ "updated": "2026-12-25T00:26:52Z",
+ "version": "3721655e9a57baf8"
+}
