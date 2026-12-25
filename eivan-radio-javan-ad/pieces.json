@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "eivan-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-e78e9e0c-web.jpg",
+   "download": "01-Home-Feed-e78e9e0c.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "e78e9e0cffd99c5e54148cb3c5a8971ea14e15e5cbca94e2880ff1beb807dcd1",
+   "bytes": 223158,
+   "download_bytes": 223158,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:09:16Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-326bfc55-web.jpg",
+   "download": "02-Full-Screen-326bfc55.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "326bfc5532ccf8475c918974363879e7e8d2b78082e9fba0ca2cd9e5f5608f4f",
+   "bytes": 212549,
+   "download_bytes": 212549,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-24-new-leads-ca",
+   "added": "2026-12-25T00:09:16Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Eivan Persian Kitchen + Bar",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/eivan-radio-javan-ad/",
+ "updated": "2026-12-25T00:09:16Z",
+ "version": "f25f185489f415db"
+}
