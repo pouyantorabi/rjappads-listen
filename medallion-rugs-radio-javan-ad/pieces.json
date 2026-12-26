@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "medallion-rugs-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-0229c279-web.jpg",
+   "download": "01-Home-Feed-0229c279.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "0229c27962cb6d038c5112f71183f4d9d6d6074801ccc4224d3503eb223d4273",
+   "bytes": 275131,
+   "download_bytes": 275131,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-26-prospect-samples",
+   "added": "2026-12-26T17:23:06Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-9083e33f-web.jpg",
+   "download": "02-Full-Screen-9083e33f.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "9083e33f2a33daea58110e383587214cf1bb90946b4a755016b46780ffa4b84f",
+   "bytes": 328820,
+   "download_bytes": 328820,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-26-prospect-samples",
+   "added": "2026-12-26T17:23:06Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Medallion Rug Gallery",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/medallion-rugs-radio-javan-ad/",
+ "updated": "2026-12-26T17:23:06Z",
+ "version": "3994d45536a85198"
+}
