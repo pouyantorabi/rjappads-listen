@@ -119,12 +119,44 @@
    "source": "folder:ebb590821f92",
    "added": "2026-12-25T12:01:42Z",
    "updated": null
+  },
+  {
+   "n": 6,
+   "name": "Voice ad in English",
+   "key": "voice-ad-in-english",
+   "kind": "audio",
+   "show": "06-Voice-ad-in-English-d7e7bde2.mp3",
+   "download": "06-Voice-ad-in-English-d7e7bde2.mp3",
+   "download_as": "Voice ad in English.mp3",
+   "sha256": "d7e7bde25084a764c71f233e3753032c25864fa0bd88bf7be2888e7d610ff54b",
+   "bytes": 537957,
+   "download_bytes": 537957,
+   "group": "Voice ads",
+   "source": "folder:5e0aff7b160b",
+   "added": "2026-12-26T08:05:55Z",
+   "updated": null
+  },
+  {
+   "n": 7,
+   "name": "Voice ad in Farsi",
+   "key": "voice-ad-in-farsi",
+   "kind": "audio",
+   "show": "07-Voice-ad-in-Farsi-b16f2b32.mp3",
+   "download": "07-Voice-ad-in-Farsi-b16f2b32.mp3",
+   "download_as": "Voice ad in Farsi.mp3",
+   "sha256": "b16f2b32b78d3cc573d8dcc9c7f43b3141444611c271a4900efc1d4b7f994046",
+   "bytes": 541092,
+   "download_bytes": 541092,
+   "group": "Voice ads",
+   "source": "folder:5e0aff7b160b",
+   "added": "2026-12-26T08:05:55Z",
+   "updated": null
   }
  ],
- "title": "Yummy Mimochi: your first ad",
+ "title": "Yummy Mimochi: your ads",
  "by": "RJ Advertising",
- "note": "Your WhatsApp number is now on all four. The cake in English is set up as a draft in your account: number 5 shows it as it looks in the app.",
+ "note": "New: your voice ads, in English and Farsi. Press play. While they play, your picture and an Order Now button (to your WhatsApp) are on the screen. Both are set up as drafts in your account.",
  "url": "https://listen.rjappads.com/yummy-mimochi-radio-javan-ad/",
- "updated": "2026-12-25T12:01:42Z",
- "version": "9bf88e21d8e8834d"
+ "updated": "2026-12-26T08:05:55Z",
+ "version": "a2effea7d1146e9f"
 }
