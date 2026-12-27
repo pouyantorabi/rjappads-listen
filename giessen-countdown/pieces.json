@@ -1,0 +1,27 @@
+{
+ "made_by": "share_page",
+ "slug": "giessen-countdown",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "RJParty Giessen NewYear Countdown 1080x1920",
+   "key": "rjparty-giessen-newyear-countdown-1080x1920",
+   "kind": "video",
+   "show": "01-RJParty-Giessen-NewYear-Countdown-1080x1920-769b9e4e-play.mp4",
+   "download": "01-RJParty-Giessen-NewYear-Countdown-1080x1920-769b9e4e.mp4",
+   "download_as": "RJParty Giessen NewYear Countdown 1080x1920.mp4",
+   "sha256": "769b9e4e0feaf9c762c1a8de8addca0dc1625a4be945a95325a2718263f126da",
+   "bytes": 42586664,
+   "download_bytes": 42586664,
+   "source": "2026-12-17-d-e3a2698bd93413c9b3fd315a",
+   "added": "2026-12-27T16:55:25Z",
+   "updated": null
+  }
+ ],
+ "title": "RJ Party Giessen · New Year countdown",
+ "by": "RJ Advertising",
+ "note": null,
+ "url": "https://listen.rjappads.com/giessen-countdown/",
+ "updated": "2026-12-27T16:55:25Z",
+ "version": "dae0e471a7e57c30"
+}
