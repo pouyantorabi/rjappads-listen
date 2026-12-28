@@ -7,52 +7,73 @@
    "name": "Home Feed",
    "key": "home-feed",
    "kind": "picture",
-   "show": "01-Home-Feed-8c4a12e4-web.jpg",
-   "download": "01-Home-Feed-8c4a12e4.jpg",
+   "show": "01-Home-Feed-4097fd66-web.jpg",
+   "download": "01-Home-Feed-4097fd66.jpg",
    "download_as": "Home Feed.jpg",
-   "sha256": "8c4a12e4aa23e6e3f63b2ce3968d0e919ff8c7ed5ad6e37d3ed3bf424790d999",
-   "bytes": 353093,
-   "download_bytes": 353093,
+   "sha256": "4097fd66f0e344a096dfb439016b9c4434f3aa1e9bb0cd8e0b8706a649c046b6",
+   "bytes": 352829,
+   "download_bytes": 352829,
    "width": 1200,
    "height": 1200,
    "group": "In English",
    "source": "2026-12-26-simurgh-samples",
    "added": "2026-12-26T20:56:19Z",
-   "updated": null
+   "updated": "2026-12-28T00:55:31Z",
+   "before": [
+    {
+     "sha256": "8c4a12e4aa23e6e3f63b2ce3968d0e919ff8c7ed5ad6e37d3ed3bf424790d999",
+     "until": "2026-12-28T00:55:31Z",
+     "name": "Home Feed"
+    }
+   ]
   },
   {
    "n": 2,
    "name": "Full Screen",
    "key": "full-screen",
    "kind": "picture",
-   "show": "02-Full-Screen-ec44472f-web.jpg",
-   "download": "02-Full-Screen-ec44472f.jpg",
+   "show": "02-Full-Screen-e09d6add-web.jpg",
+   "download": "02-Full-Screen-e09d6add.jpg",
    "download_as": "Full Screen.jpg",
-   "sha256": "ec44472f7913a66aea0925aa9fa12011c4d2ff73d880e022098c2f52cc1ce16e",
-   "bytes": 544088,
-   "download_bytes": 544088,
+   "sha256": "e09d6addb4f8040782293ce7b77b7da1a2586bc501c7deadb2f061c712bd6a81",
+   "bytes": 543731,
+   "download_bytes": 543731,
    "width": 1080,
    "height": 1920,
    "group": "In English",
    "source": "2026-12-26-simurgh-samples",
    "added": "2026-12-26T20:56:19Z",
-   "updated": null
+   "updated": "2026-12-28T00:55:31Z",
+   "before": [
+    {
+     "sha256": "ec44472f7913a66aea0925aa9fa12011c4d2ff73d880e022098c2f52cc1ce16e",
+     "until": "2026-12-28T00:55:31Z",
+     "name": "Full Screen"
+    }
+   ]
   },
   {
    "n": 3,
    "name": "Full Screen, moving",
    "key": "full-screen,-moving",
    "kind": "video",
-   "show": "03-Full-Screen-moving-b7fa5a21.mp4",
-   "download": "03-Full-Screen-moving-b7fa5a21.mp4",
+   "show": "03-Full-Screen-moving-f4beb3fe.mp4",
+   "download": "03-Full-Screen-moving-f4beb3fe.mp4",
    "download_as": "Full Screen, moving.mp4",
-   "sha256": "b7fa5a21c77261259948c1a4b368f73874f701586a2b3c1fd7d150a3daca6af5",
-   "bytes": 3231485,
-   "download_bytes": 3231485,
+   "sha256": "f4beb3fe07cd458f03e4e4a555fce4b1a8b9fe2b432ab959709d8c0cd4ce5b46",
+   "bytes": 3248520,
+   "download_bytes": 3248520,
    "group": "In English",
    "source": "2026-12-26-simurgh-samples",
    "added": "2026-12-26T20:56:19Z",
-   "updated": null
+   "updated": "2026-12-28T00:55:31Z",
+   "before": [
+    {
+     "sha256": "b7fa5a21c77261259948c1a4b368f73874f701586a2b3c1fd7d150a3daca6af5",
+     "until": "2026-12-28T00:55:31Z",
+     "name": "Full Screen, moving"
+    }
+   ]
   },
   {
    "n": 4,
@@ -111,6 +132,6 @@
  "by": "RJ Advertising",
  "note": "Made from your game's own art, in English and Farsi. Title under the ad: Anahita needs your thumbs. Button: Play. They are examples, so words and pictures can change.",
  "url": "https://listen.rjappads.com/simurgh-radio-javan-ad/",
- "updated": "2026-12-26T20:56:19Z",
- "version": "c56f39bbe485994e"
+ "updated": "2026-12-28T00:55:31Z",
+ "version": "dc812c5eaf2c14a4"
 }
