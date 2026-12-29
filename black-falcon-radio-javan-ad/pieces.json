@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "black-falcon-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-58e699da-web.jpg",
+   "download": "01-Home-Feed-58e699da.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "58e699da91c93edf4e094f8a54c22b8096dad3b1800f8116808aca9f53f68a28",
+   "bytes": 389528,
+   "download_bytes": 389528,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-29-dubai-ads",
+   "added": "2026-12-29T17:36:18Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-b14d9da3-web.jpg",
+   "download": "02-Full-Screen-b14d9da3.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "b14d9da30c61aa0375ea3272dba93f03659e802838634c18493fd2964af267a0",
+   "bytes": 548031,
+   "download_bytes": 548031,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-29-dubai-ads",
+   "added": "2026-12-29T17:36:18Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Black Falcon Real Estate",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/black-falcon-radio-javan-ad/",
+ "updated": "2026-12-29T17:36:18Z",
+ "version": "d7a731d207bd6700"
+}
