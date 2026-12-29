@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "rice-kitchen-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-3fa43199-web.jpg",
+   "download": "01-Home-Feed-3fa43199.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "3fa4319996281ced90f3994cfc03cab702a7824643ab825f26d4de0349f7a6c4",
+   "bytes": 161498,
+   "download_bytes": 161498,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-29-new-finds",
+   "added": "2026-12-29T20:07:06Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-ad36640e-web.jpg",
+   "download": "02-Full-Screen-ad36640e.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "ad36640ecb81df940adaa6050b74a6344d684a11aafd3e0329efca0934cada0c",
+   "bytes": 162691,
+   "download_bytes": 162691,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-29-new-finds",
+   "added": "2026-12-29T20:07:06Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Rice Kitchen",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/rice-kitchen-radio-javan-ad/",
+ "updated": "2026-12-29T20:07:06Z",
+ "version": "8224cfcf76ec47bc"
+}
