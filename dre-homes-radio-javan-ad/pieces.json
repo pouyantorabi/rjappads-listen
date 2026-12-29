@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "dre-homes-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-e8f45e58-web.jpg",
+   "download": "01-Home-Feed-e8f45e58.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "e8f45e58597d58a22becb4e9dfa57aff429b7a8bea6a5081a5fc95693ac083db",
+   "bytes": 293317,
+   "download_bytes": 293317,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-29-dubai-ads",
+   "added": "2026-12-29T17:39:45Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-2292a371-web.jpg",
+   "download": "02-Full-Screen-2292a371.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "2292a37127d5e09d3a855ae93959bcd672c50e4ed55df4dc8e1149e621d2d93b",
+   "bytes": 382592,
+   "download_bytes": 382592,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-29-dubai-ads",
+   "added": "2026-12-29T17:39:45Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for DRE Homes",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/dre-homes-radio-javan-ad/",
+ "updated": "2026-12-29T17:39:45Z",
+ "version": "f402fa74e9a22aa4"
+}
