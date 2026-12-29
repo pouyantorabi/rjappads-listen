@@ -1,0 +1,48 @@
+{
+ "made_by": "share_page",
+ "slug": "nowrooz-law-radio-javan-ad",
+ "pieces": [
+  {
+   "n": 1,
+   "name": "Home Feed",
+   "key": "home-feed",
+   "kind": "picture",
+   "show": "01-Home-Feed-ee267464-web.jpg",
+   "download": "01-Home-Feed-ee267464.jpg",
+   "download_as": "Home Feed.jpg",
+   "sha256": "ee267464e0bc33c45b611bc48c4e41d71b2c18d2a192c7db33269cb00d8187a0",
+   "bytes": 302742,
+   "download_bytes": 302742,
+   "width": 1200,
+   "height": 1200,
+   "group": "In English",
+   "source": "2026-12-29-new-finds",
+   "added": "2026-12-29T19:57:09Z",
+   "updated": null
+  },
+  {
+   "n": 2,
+   "name": "Full Screen",
+   "key": "full-screen",
+   "kind": "picture",
+   "show": "02-Full-Screen-aa440d8b-web.jpg",
+   "download": "02-Full-Screen-aa440d8b.jpg",
+   "download_as": "Full Screen.jpg",
+   "sha256": "aa440d8bc44ec1f9deb97479dafabc057198f28e63d6d671adbeade0eee1e9be",
+   "bytes": 382466,
+   "download_bytes": 382466,
+   "width": 1080,
+   "height": 1920,
+   "group": "In English",
+   "source": "2026-12-29-new-finds",
+   "added": "2026-12-29T19:57:09Z",
+   "updated": null
+  }
+ ],
+ "title": "An example ad for Nowrooz Law Group",
+ "by": "RJ Advertising",
+ "note": "One picture for the Home Feed, one for Full Screen. It is an example, so words and photos can change.",
+ "url": "https://listen.rjappads.com/nowrooz-law-radio-javan-ad/",
+ "updated": "2026-12-29T19:57:09Z",
+ "version": "00c3f06384786838"
+}
