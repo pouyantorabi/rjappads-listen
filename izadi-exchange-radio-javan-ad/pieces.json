@@ -85,7 +85,7 @@
    "sha256": "3527ffc4cee5c5e7286f29a473984877b2efc29af670006a0da6c468fce19742",
    "bytes": 342771,
    "download_bytes": 342771,
-   "group": "In Farsi",
+   "group": "Audio ads",
    "source": "folder:b9e26d94f960",
    "added": "2026-12-30T03:05:34Z",
    "updated": null
@@ -101,7 +101,7 @@
    "sha256": "9d52ce569695224628fe6ac0d3269c4668f83fe7cca316e518598c0842a24164",
    "bytes": 370461,
    "download_bytes": 370461,
-   "group": "In English",
+   "group": "Audio ads",
    "source": "folder:b9e26d94f960",
    "added": "2026-12-30T03:05:34Z",
    "updated": null
@@ -111,6 +111,6 @@
  "by": "RJ Advertising",
  "note": "Your pictures and your audio ad, in Farsi and in English. It is an example, so words and photos can change.",
  "url": "https://listen.rjappads.com/izadi-exchange-radio-javan-ad/",
- "updated": "2026-12-30T03:05:34Z",
- "version": "7e738207a3b06207"
+ "updated": "2026-12-30T03:08:02Z",
+ "version": "893d1217dd1e801a"
 }
